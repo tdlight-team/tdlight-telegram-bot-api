@@ -8128,7 +8128,7 @@ class Client::TdOnCheckChatCallback final : public TdQueryCallback {
   OnChatChecked on_success_;
 };
 
-template <class OnSuccess>
+
 class Client::TdOnCheckChatNoFailCallback final : public TdQueryCallback {
  public:
   TdOnCheckChatNoFailCallback(int64 chat_id, PromisedQueryPtr query, OnChatChecked on_success)
